@@ -20,4 +20,5 @@ Use delimiter (underscore? period? dash?) to separate fields in the file name. D
 Please keep FASTQ/A files `gzip` compressed to minimize disk space.
 
 Compress a file: `gzip fileName.fastq`
-Decompress a file (if needed): `gunzip fileName.fastq`
+
+Decompress a file (if needed): `gunzip fileName.fastq.gz`
