@@ -18,6 +18,7 @@ Example: `NMNH-12345_Percidae-Etheostoma-olmstedi_OtherStuff.fastq.gz`
 Why is this helpful? Let's imagine you wanted to create a table to species names from a recent sequencing run. With a consistent naming scheme for your files, it's easy!
 
 ```
+# print list of unique species in my FASTQ files
 cut -f2 -d"_" *.fastq.gz | cut -f2,3 -d "-" | sort | uniq
 ```
 
