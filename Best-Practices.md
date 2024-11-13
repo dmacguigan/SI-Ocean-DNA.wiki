@@ -11,14 +11,15 @@ Ideas for required fields:
 - Taxonomic ID (Family-Genus-Species?), no abbreviations
 - anything else?
 
-Use consitent delimiter (underscore? period? dash?) to separate fields in the file name. Delimiter must NOT be used within the fields.
+NO SPACES in file name. Use consistent delimiter (underscore? period? dash?) to separate fields in the file name. Delimiter must NOT be used within the fields. If a field is unknown for a specific sample, insert `NA`, do not skip the field.
 
 Example: `NMNH-12345_Percidae-Etheostoma-olmstedi_OtherStuff.fastq.gz`
 
-If a field is unknown for a specific sample, insert `NA`, do not skip the field.
+Why is this helpful? Let's imagine you wanted to create a table to species names from a recent sequencing run. With a consistent naming scheme for your files, it's easy!
 
-NO SPACES in file name
-
+```
+cut -f2 -d"_" *.fastq.gz | cut -f2,3 -d "-" | sort | uniq
+```
 
 Please keep FASTQ/A files `gzip` compressed to minimize disk space.
 
