@@ -44,6 +44,6 @@ Unlimited storage? Incrementally backed up daily, fully backed up weekly.)]
   class Rename,Analyses,Move1,Move2,Move3,Move4 process
   class GenoHub,Scratch,Store,XDrive storage
 
-  click Rename "https://github.com/dmacguigan/SI-Ocean-DNA/wiki/Best-Practices-Guides#sequence-data-file"
+  click Rename "https://github.com/dmacguigan/SI-Ocean-DNA/wiki/Best-Practices#sequence-data-file"
 
 ```
