@@ -1,7 +1,7 @@
 All scripts below can be submitted as jobs on the NMNH Hydra cluster using `qsub`. 
 
 > [!NOTE]
-> `AISO` refers to a specific script format with 4 required sections: ABOUT, INPUTS, SCRIPT, and OUTPUTS 
+> `AISO` refers to a specific script format with 4 required sections: ABOUT, INPUTS, SCRIPT, and OUTPUTS.
 > The user should only need to modify the INPUTS section of the script
 
 # [AISO_GetOrganelle_Hydra.sh](https://github.com/dmacguigan/SI-Ocean-DNA/blob/main/scripts/Hydra/AISO_GetOrganelle_Hydra.sh)
