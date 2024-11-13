@@ -9,4 +9,4 @@ Script takes 2 arguments:
 1) tab-delimited text file with two columns, first column is old string in file names, second column is new string in file names
 2) directory to recursively search
 
-usage: recursiveRenameFiles.sh NAMES_FILE.txt /PATH/TO/DIRECTORY/TO/SEARCH
+usage: `recursiveRenameFiles.sh NAMES_FILE.txt /PATH/TO/DIRECTORY/TO/SEARCH`
