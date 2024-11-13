@@ -10,3 +10,5 @@ Script takes 2 arguments:
 2) directory to recursively search
 
 usage: `recursiveRenameFiles.sh NAMES_FILE.txt /PATH/TO/DIRECTORY/TO/SEARCH`
+
+# [recursiveReplaceStrings.sh](https://github.com/dmacguigan/SI-Ocean-DNA/blob/main/scripts/utils/recursiveReplaceStrings.sh)
