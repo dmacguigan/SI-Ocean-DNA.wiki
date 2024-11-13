@@ -1,4 +1,6 @@
-## Sequence Data File Names -- Best Practices Guide
+## Naming Conventions for Sequence Data File
+
+FASTQ or FASTA files containing DNA sequence data.
 
 Required fields:
 - Voucher/Catalog ID
