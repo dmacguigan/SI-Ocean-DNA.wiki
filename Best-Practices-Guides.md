@@ -1,4 +1,6 @@
-# Naming Conventions for Sequence Data File
+# Naming Conventions
+
+## Sequence Data File
 
 FASTQ or FASTA files containing DNA sequence data.
 
