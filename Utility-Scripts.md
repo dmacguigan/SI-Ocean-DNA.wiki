@@ -2,6 +2,8 @@
 
 Script to batch rename many files. Can replace all or part of the file names. Runs on all files recursively within the specified directory (second argument).
 
+Requires the Linux [rename](https://man7.org/linux/man-pages/man1/rename.1.html) tool.
+
 > [!WARNING]
 > PLEASE consider making a backup of the target directory before running this script
 
