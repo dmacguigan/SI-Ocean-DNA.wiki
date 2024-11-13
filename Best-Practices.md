@@ -19,7 +19,7 @@ Why is this helpful? Let's imagine you wanted to create a table to species names
 
 ```
 # print list of unique species in my FASTQ files
-cut -f2 -d"_" *.fastq.gz | cut -f2,3 -d "-" | sort | uniq
+find /PATH/TO/MY/DIRECTORY/*.fastq.gz -printf "%f\n" | cut -f2 -d"_" | cut -f2,3 -d "-" | sort | uniq
 ```
 
 Please keep FASTQ/A files `gzip` compressed to minimize disk space.
