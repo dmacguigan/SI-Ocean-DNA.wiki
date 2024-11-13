@@ -1,6 +1,6 @@
 # [recursiveRenameFiles.sh](https://github.com/dmacguigan/SI-Ocean-DNA/blob/main/scripts/utils/recursiveRenameFiles.sh)
 
-Script to replace rename files. Can replace all or part of the file name. Runs on all files recursively within the specified directory (second argument).
+Script to batch rename many files. Can replace all or part of the file names. Runs on all files recursively within the specified directory (second argument).
 
 > [!WARNING]
 > PLEASE consider making a backup of the target directory before running this script
