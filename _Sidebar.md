@@ -3,7 +3,7 @@
 - [[Home]]
 - [[Data Management]]
 - [[Best Practices]]
-  - [[Naming Conventions]]
+  - [[Best Practices#Naming Conventions]]
 - [[Utility Scripts]]
 - [[Hydra Analysis Scripts]]
 
