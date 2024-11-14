@@ -1,7 +1,7 @@
 # Table of Contents
 
 - [[Home]]
-- [[[Data Management]]
+- [[Data Management]]
 - [[Best Practices]]
 - [[Utility Scripts]]
 - [[Hydra Analysis Scripts]]
