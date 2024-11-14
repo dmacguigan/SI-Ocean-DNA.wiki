@@ -3,7 +3,9 @@
 - [[Home]]
 - [[Data Management]]
 - [[Best Practices]]
-  - [[Best Practices#Naming Conventions]]
+  - [Naming Conventions]
 - [[Utility Scripts]]
 - [[Hydra Analysis Scripts]]
 
+
+[Naming Conventions]: https://github.com/dmacguigan/SI-Ocean-DNA/wiki/Best-Practices#Naming-Conventions
