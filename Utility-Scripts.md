@@ -7,6 +7,7 @@ Requires the util-linux [rename](https://manpages.debian.org/stretch/util-linux/
 > [!WARNING]
 > PLEASE consider making a backup of the target directory before running this script
 
+Help documentation:
 ```
 Syntax: batchRenameFiles.sh [-h|d|t|m]
 Options:
