@@ -16,7 +16,7 @@ Demultiplexed and compressed sequence reads in FASTQ format. Files should end in
   XDrive[(**X Drive**
 MAC -- &bsol;&bsol;SI-OCIO-QNAS2&bsol;NMNH-DEPARTMENT
 WINDOWS -- SMB://SI-OCIO-QNAS2/NMNH-DEPARTMENT
-Incrementally backed up daily, fully backed up weekly.)]
+Incrementally backed up daily, fully backed up weekly. Only accessible from SI computers.)]
   GDrive[(**NOAA Google Drive**
 Unlimited storage space on NSL Google Shared Drive. Only accessible by NOAA employees.)]
 
