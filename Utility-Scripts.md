@@ -1,6 +1,6 @@
 # [batchRenameFiles.sh](https://github.com/dmacguigan/SI-Ocean-DNA/blob/main/scripts/utils/batchRenameFiles.sh)
 
-Script to batch rename many files. Can replace all ("-m full") or part ("-m partial") of the file names in a target directory.
+Script to quickly rename many files. Can replace all ("-m full") or part ("-m partial") of the file names in a target directory.
 
 Requires the util-linux [rename](https://manpages.debian.org/stretch/util-linux/rename.ul.1.en.html) tool.
 
