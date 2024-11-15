@@ -19,6 +19,11 @@ t     Tab-delimited txt file with two columns:
 m     File rename mode [full|partial]
 ```
 
+> [!TIP]
+> This script requires UNIX line endings for the names table ("-t").
+> If you created your names table using Excel or a Windows computer, it may have DOS line endings.
+> You can easily convert your names to the correct line endings using [dos2unix](https://dos2unix.sourceforge.io/).
+
 Full replacement mode example:
 ```bash
 # download the script
@@ -63,9 +68,6 @@ bash batchRenameFiles.sh -m partial -d ./partial_test -t names.txt
 ls -l partial_test
 ```
 
-> [!TIP]
-> This script requires UNIX line endings for the names table ("-t").
-> If you created your names table using Excel or a Windows computer, it may have DOS line endings.
-> You can easily convert your names to the correct line endings using [dos2unix](https://dos2unix.sourceforge.io/).
+
 
 # [recursiveReplaceStrings.sh](https://github.com/dmacguigan/SI-Ocean-DNA/blob/main/scripts/utils/recursiveReplaceStrings.sh)
