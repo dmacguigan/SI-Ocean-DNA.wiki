@@ -18,8 +18,7 @@ MAC -- &bsol;&bsol;SI-OCIO-QNAS2&bsol;NMNH-DEPARTMENT
 WINDOWS -- SMB://SI-OCIO-QNAS2/NMNH-DEPARTMENT
 Incrementally backed up daily, fully backed up weekly.)]
   GDrive[(**NOAA Google Drive**
-Unlimited storage space on NSL Google Shared Drive.
-Only accessible by NOAA employees.)]
+Unlimited storage space on NSL Google Shared Drive. Only accessible by NOAA employees.)]
 
   Move1[/download raw FASTQ files/]
   Move2[/copy renamed raw FASTQs/]
