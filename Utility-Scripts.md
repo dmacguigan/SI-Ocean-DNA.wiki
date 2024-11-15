@@ -22,7 +22,7 @@ m     File rename mode [full|partial]
 > [!TIP]
 > This script requires UNIX line endings for the `-t` names table.
 > If you created your names table using Excel or a Windows computer, it may have DOS line endings.
-> You can easily convert your names to the correct line endings using [dos2unix](https://dos2unix.sourceforge.io/).
+> You can easily convert your table to the correct format using [dos2unix](https://dos2unix.sourceforge.io/).
 
 Full replacement mode example:
 ```bash
