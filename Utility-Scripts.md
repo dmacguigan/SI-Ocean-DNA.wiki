@@ -21,6 +21,8 @@ m     File rename mode [full|partial]
 
 Full replacement mode example:
 ```bash
+# download the script
+wget https://raw.githubusercontent.com/dmacguigan/SI-Ocean-DNA/refs/heads/main/scripts/utils/batchRenameFiles.sh
 # make a test directory
 mkdir full_test
 # add some empty test files
@@ -41,6 +43,8 @@ ls -l full_test
 
 Partial replacement mode example:
 ```bash
+# download the script
+wget https://raw.githubusercontent.com/dmacguigan/SI-Ocean-DNA/refs/heads/main/scripts/utils/batchRenameFiles.sh
 # make a test directory
 mkdir partial_test
 # add some empty test files
