@@ -5,23 +5,23 @@ graph TD;
 
   GenoHub[**GenoHub**
 Demultiplexed and compressed sequence reads in FASTQ format. Files should end in “.fastq.gz” or “.fq.gz”. Is there any consistent naming scheme?]
-  Rename("`Rename FASTQ files following Best Practices Guide`")
   Analyses(Run quality/adapter trimming, mitogenome assembly, etc)
   Scratch[(**Hydra Scratch**
 /scratch/???/USER_ID
-40 TB. Not backed up. Might set up automatic file purging to keep space clean.)]
+40 TB. Not backed up. Might need automatic file purging to keep space clean.)]
   Store[(**Hydra Store**
 /store/???/USER_ID
 40 TB. Not backed up. For non-active projects or large raw data files. Drive system is slower, can't be used for active analysis)]
-  XDrive[(**X Drive**
-MAC -- &bsol;&bsol;SI-OCIO-QNAS2&bsol;NMNH-DEPARTMENT
-WINDOWS -- SMB://SI-OCIO-QNAS2/NMNH-DEPARTMENT
-Incrementally backed up daily, fully backed up weekly. Only accessible from SI computers.)]
+  XDrive[(**P Drive**
+P:&bsol;NMNH-OCEAN-DNA
+Initially 5 TB. Incrementally backed up daily, fully backed up weekly. Only accessible from SI computers.)]
   GDrive[(**NOAA Google Drive**
 Unlimited storage space on NSL Google Shared Drive. Only accessible by NOAA employees.)]
+  
+  Rename("`Dan? renames FASTQ files following Best Practices Guide`")
 
-  Move1[/download raw FASTQ files/]
-  Move2[/copy renamed raw FASTQs/]
+  Move1[/Dan? downloads raw FASTQ files/]
+  Move2[/Dan? copies renamed raw FASTQs/]
   Move3[/copy clean reads and final results/]
   Move4[/Dan runs monthly backup/]
 
