@@ -11,6 +11,8 @@ Ideas for required fields:
 - Taxonomic ID (Family-Genus-Species?), no abbreviations
 - anything else?
 
+Need to consider the issue of when the same sample is sequenced twice. Include a unique identifier based on sequencing batch, plate, and well?
+
 NO SPACES in file name. Use consistent delimiter (underscore? period? dash?) to separate fields in the file name. Delimiter must NOT be used within the fields. If a field is unknown for a specific sample, insert `NA`, do not skip the field.
 
 Example: `NMNH-12345_Percidae-Etheostoma-olmstedi_OtherStuff.fastq.gz`
